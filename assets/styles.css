@@ -1,0 +1,82 @@
+/* ============================================================================
+   assets/styles.css
+   Tokens de branding dinámico, micro-animaciones suaves y scrollbars refinados
+   ============================================================================ */
+
+:root {
+    --brand-primary: #4f46e5;
+    --brand-secondary: #0f172a;
+}
+
+/* Micro-animaciones suaves */
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.animate-fade-up {
+    animation: fadeSlideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pop-in {
+    animation: popIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Utilidades basadas en color de branding del negocio */
+.bg-brand {
+    background-color: var(--brand-primary) !important;
+}
+
+.text-brand {
+    color: var(--brand-primary) !important;
+}
+
+.border-brand {
+    border-color: var(--brand-primary) !important;
+}
+
+.ring-brand:focus {
+    --tw-ring-color: var(--brand-primary);
+}
+
+/* Glassmorphism sutil para barras y tarjetas destacadas */
+.glass-surface {
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+/* Scrollbar minimalista */
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.45);
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.7);
+}
