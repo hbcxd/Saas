@@ -9,8 +9,8 @@
  * IMPORTANTE: Nunca coloques la `service_role` key en código frontend.
  */
 export const SUPABASE_CONFIG = {
-    url: window.__ENV__?.SUPABASE_URL || 'https://TU-PROYECTO.supabase.co',
-    anonKey: window.__ENV__?.SUPABASE_ANON_KEY || 'TU-SUPABASE-ANON-PUBLIC-KEY',
+    url: window.__ENV__?.SUPABASE_URL || 'https://xxvbsfzfvutayriptxdo.supabase.co',
+    anonKey: window.__ENV__?.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh4dmJzZnpmdnV0YXlyaXB0eGRvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg1MTA3MDUsImV4cCI6MjExNDA4NjcwNX0.tyInStEiF9OgKbs6fNFf1fwBgFHtK8ryYcFyFJzXAhw',
 };
 
 export function isSupabaseConfigured() {
